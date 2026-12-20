@@ -26,7 +26,7 @@
 <p>I’ve served on the Joomla Extensions Directory team and regularly contribute to the Joomla forums and GitHub repositories. I also create tutorials on my <a href="https://www.youtube.com/c/BearsTutorials">YouTube channel</a> to help others learn Joomla.
 <br>I enjoy working with <br><a href="https://am-graphix.com"><img src="https://n6rej.github.io/images/AMGLogo2019-justlogo500.jpg" width="250" style="height:auto;" alt="Am-Graphix"></a></p>
 I frequently use following software<br>
-<img src="https://cdn.joomla.org/images/Joomla_logo.png" alt="joomla" height="64" /> <img src="https://n6rej.github.io/images/phpstorm.png" alt="phpstorm" height="64" /> <img src="https://n6rej.github.io/images/bootstrap.png" alt="bootstrap" height="64" /> <img src="https://n6rej.github.io/images/browser-stack.png" alt="browser-stack" height="64" /> <img src="https://github.com/N6REJ/n6rej.github.io/assets/1850089/a86be0cd-a463-4107-9ec3-a6b8756776b1" alt="bearsampp" height="64" />
+<img src="https://cdn.joomla.org/images/Joomla_logo.png" alt="joomla" height="64" /> <img src="https://n6rej.github.io/images/bootstrap.png" alt="bootstrap" height="64" /> <img src="https://n6rej.github.io/images/browser-stack.png" alt="browser-stack" height="64" /> <img src="https://github.com/N6REJ/n6rej.github.io/assets/1850089/a86be0cd-a463-4107-9ec3-a6b8756776b1" alt="bearsampp" height="64" />
 </section>
 <section>
 <h2>Connect With Me</h2>
